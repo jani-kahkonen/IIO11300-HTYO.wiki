@@ -1,2 +1,3 @@
 # IIO11300-HTYO
-## Spesifikaatio
+## Käyttötarkoitus
+Sovelluksen käyttötarkoituksena on tiedon syöttäminen tietokantoihin (esim. Verkkokaupat, varastot).
