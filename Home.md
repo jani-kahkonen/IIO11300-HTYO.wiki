@@ -30,5 +30,5 @@ Sovellus tulee käyttämään vain standardi kirjastoa.
 | 12 | 10 h | Tarkennettu suunnitelma |
 | 13 | 20 h | Käyttöliittymä |
 | 14 | 20 h | Sovelluslogiikka |
-| 15 | 5 h | Viimeistely ja palautus |
+| 15 | 5 h | Testaus |
 Arvio käytettävästä ajasta 60 h.
