@@ -28,4 +28,4 @@ Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää t
 | 13 | 20 h | Käyttöliittymä |
 | 14 | 20 h | Sovelluslogiikka |
 | 15 | 5 h | Viimeistely ja palautus |
-| | | Arvio käytettävästä ajasta 60 h |
+Arvio käytettävästä ajasta 60 h.
