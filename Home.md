@@ -19,6 +19,7 @@ http://www.hanselman.com/blog/AReminderOnThreeMultiTierLayerArchitectureDesignBr
 Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää tietokantaa. Tarkempi selostus tulee myöhemmin kun lopullinen suunnitelma valmistunut.
 
 ## Käyttöliittymä
+![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
 
 ## Kirjastot
 Sovellus tulee käyttämään vain standardi kirjastoa.
