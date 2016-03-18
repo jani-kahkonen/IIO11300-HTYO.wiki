@@ -5,6 +5,8 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 
 ## Käyttötapauskaavio
 
+## Aktiviteettikaavio
+
 ## Arkkitehtuuri
 Sovellus tulee "näillä tiedoilla" käyttämään 3-kerros arkkitehtuuria. Tarkempi selostus tulee myöhemmin kun lopullinen suunnitelma valmistunut.
 
