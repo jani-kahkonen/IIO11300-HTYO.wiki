@@ -21,3 +21,8 @@ Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää t
 ## Kirjastot
 
 ## Aikataulu
+vko 11
+vko 12
+vko 13
+vko 14
+vko 15
