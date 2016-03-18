@@ -17,3 +17,7 @@ http://www.hanselman.com/blog/AReminderOnThreeMultiTierLayerArchitectureDesignBr
 Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää tietokantaa. Tarkempi selostus tulee myöhemmin kun lopullinen suunnitelma valmistunut.
 
 ## Käyttöliittymä
+
+## Kirjastot
+
+## Aikataulu
