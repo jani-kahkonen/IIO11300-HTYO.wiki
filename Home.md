@@ -19,6 +19,7 @@ Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää t
 ## Käyttöliittymä
 
 ## Kirjastot
+Sovellus tulee käyttämään vain standardi kirjastoa.
 
 ## Aikataulu
 | VKO | Aika | Tehtävä |
