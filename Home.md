@@ -6,7 +6,7 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 ## Käyttötapauskaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/UseCase.png)
 
-## Aktiviteettikaavio
+## Vuokaavio
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/ActivityDiagram.png)
 
 ## Arkkitehtuuri
