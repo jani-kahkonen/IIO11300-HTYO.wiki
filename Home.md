@@ -20,6 +20,7 @@ Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää t
 
 ## Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
+Luonnos käyttöliittymästä.
 
 ## Kirjastot
 Sovellus tulee käyttämään vain standardi kirjastoa.
