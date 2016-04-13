@@ -10,7 +10,7 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/ActivityDiagram.png)
 
 ## 4. Arkkitehtuuri
-Sovellus tulee "näillä tiedoilla" käyttämään 3-kerros arkkitehtuuria. Tarkempi selostus tulee myöhemmin kun lopullinen suunnitelma valmistunut.
+Sovellus käyttää 3-kerros arkkitehtuuria.
 
 ## 5. Tietokannat
 Sovellus käyttää kahta yksinkertaista taulua jotka ovat account ja item taulu.
@@ -41,7 +41,7 @@ CREATE TABLE item
 Luonnos käyttöliittymästä.
 
 ## 7. Kirjastot
-Sovellus tulee käyttämään vain standardi kirjastoa.
+Sovellus käyttää oletus kirjastoja.
 * MySQL
 
 ## 8. Aikataulu
