@@ -12,11 +12,27 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 ## 4. Arkkitehtuuri
 Sovellus tulee "näillä tiedoilla" käyttämään 3-kerros arkkitehtuuria. Tarkempi selostus tulee myöhemmin kun lopullinen suunnitelma valmistunut.
 
-linkki 3-kerros arkkitehtuurin kuvaukseen:
-http://www.hanselman.com/blog/AReminderOnThreeMultiTierLayerArchitectureDesignBroughtToYouByMyLateNightFrustrations.aspx
-
 ## 5. Tietokannat
-Sovellus tulee käyttämään tietokannat kurssin harjoitustyönä tehtävää tietokantaa. Tarkempi selostus tulee myöhemmin kun lopullinen suunnitelma valmistunut.
+Sovellus käyttää kahta yksinkertaista taulua jotka ovat account ja item taulu.
+
+CREATE TABLE account
+(
+  id INT NOT NULL AUTO_INCREMENT,
+  email VARCHAR(64) NOT NULL,
+  pword VARCHAR(64) NOT NULL,
+  fname VARCHAR(64) NOT NULL,
+  lname VARCHAR(64) NOT NULL,
+  rdate DATETIME NOT NULL,
+  PRIMARY KEY (id)
+);
+
+CREATE TABLE item
+(
+  id INT NOT NULL AUTO_INCREMENT,
+  iname VARCHAR(64) NOT NULL,
+  rdate DATETIME NOT NULL,
+  PRIMARY KEY (id)
+);
 
 ## 6. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
@@ -24,6 +40,7 @@ Luonnos käyttöliittymästä.
 
 ## 7. Kirjastot
 Sovellus tulee käyttämään vain standardi kirjastoa.
+-MySQL
 
 ## 8. Aikataulu
 | VKO | Aika | Tehtävä |
