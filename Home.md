@@ -15,7 +15,6 @@ Sovellus tulee "näillä tiedoilla" käyttämään 3-kerros arkkitehtuuria. Tark
 ## 5. Tietokannat
 Sovellus käyttää kahta yksinkertaista taulua jotka ovat account ja item taulu.
 
-
 CREATE TABLE account
 (
   id INT NOT NULL AUTO_INCREMENT,
@@ -25,7 +24,7 @@ CREATE TABLE account
   lname VARCHAR(64) NOT NULL,
   rdate DATETIME NOT NULL,
   PRIMARY KEY (id)
-);
+); 
 
 
 CREATE TABLE item
@@ -43,7 +42,7 @@ Luonnos käyttöliittymästä.
 
 ## 7. Kirjastot
 Sovellus tulee käyttämään vain standardi kirjastoa.
--MySQL
+* MySQL
 
 ## 8. Aikataulu
 | VKO | Aika | Tehtävä |
