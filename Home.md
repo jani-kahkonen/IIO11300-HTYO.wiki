@@ -15,6 +15,7 @@ Sovellus tulee "näillä tiedoilla" käyttämään 3-kerros arkkitehtuuria. Tark
 ## 5. Tietokannat
 Sovellus käyttää kahta yksinkertaista taulua jotka ovat account ja item taulu.
 
+
 CREATE TABLE account
 (
   id INT NOT NULL AUTO_INCREMENT,
@@ -26,6 +27,7 @@ CREATE TABLE account
   PRIMARY KEY (id)
 );
 
+
 CREATE TABLE item
 (
   id INT NOT NULL AUTO_INCREMENT,
@@ -33,6 +35,7 @@ CREATE TABLE item
   rdate DATETIME NOT NULL,
   PRIMARY KEY (id)
 );
+
 
 ## 6. Käyttöliittymä
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/kayttoliittyma.jpg)
