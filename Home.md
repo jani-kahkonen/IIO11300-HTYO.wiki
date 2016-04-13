@@ -10,7 +10,7 @@ Sovelluksen avulla käyttäjät voivat syöttää haluamaansa tietoa tietokantaa
 ![](http://student.labranet.jamk.fi/~H9575/IIO11300/kuvat/ActivityDiagram.png)
 
 ## 4. Arkkitehtuuri
-Sovellus käyttää 3-kerros arkkitehtuuria.
+Sovellus käyttää 3-kerros arkkitehtuuria. (client layer, business layer ja data layer)
 
 ## 5. Tietokannat
 Sovellus käyttää kahta yksinkertaista taulua jotka ovat account ja item taulu.
